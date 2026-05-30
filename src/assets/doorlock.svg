@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#0f172a"/>
+  <!-- Door -->
+  <rect x="120" y="50" width="160" height="210" rx="8" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <!-- Door panel details -->
+  <rect x="135" y="70" width="60" height="80" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="205" y="70" width="60" height="80" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="135" y="165" width="130" height="75" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Lock body -->
+  <rect x="187" y="155" width="26" height="22" rx="4" fill="#3b82f6"/>
+  <!-- Lock shackle (locked position) -->
+  <path d="M192 155 L192 145 Q200 136 208 145 L208 155" stroke="#60a5fa" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Keyhole -->
+  <circle cx="200" cy="164" r="4" fill="#0f172a"/>
+  <rect x="198" y="164" width="4" height="6" rx="1" fill="#0f172a"/>
+  <!-- Glowing ring around lock -->
+  <circle cx="200" cy="166" r="20" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  <!-- WiFi/IoT signal waves -->
+  <path d="M230 120 Q245 110 230 100" stroke="#22d3ee" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M234 116 Q254 104 234 92" stroke="#22d3ee" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M238 112 Q263 98 238 84" stroke="#22d3ee" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.3"/>
+  <!-- Status indicator -->
+  <circle cx="200" cy="236" r="6" fill="#22c55e"/>
+  <text x="213" y="240" font-family="monospace" font-size="10" fill="#86efac">LOCKED</text>
+  <!-- Top label -->
+  <text x="200" y="35" text-anchor="middle" font-family="monospace" font-size="13" fill="#60a5fa" font-weight="bold">Smart Door Lock System</text>
+  <!-- Circuit lines decoration -->
+  <line x1="50" y1="150" x2="110" y2="150" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+  <circle cx="50" cy="150" r="3" fill="#3b82f6" opacity="0.7"/>
+  <line x1="290" y1="150" x2="350" y2="150" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+  <circle cx="350" cy="150" r="3" fill="#3b82f6" opacity="0.7"/>
+</svg>
